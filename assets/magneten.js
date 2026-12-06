@@ -115,6 +115,18 @@ const MAGNETEN = [
   "type": "aimant"
  },
  {
+  "img": "assets/magneten/frankrijk-cheverny-raket.webp",
+  "land": "Frankrijk",
+  "regio": "Château de Cheverny",
+  "type": "figurine"
+ },
+ {
+  "img": "assets/magneten/frankrijk-cheverny-magnet.webp",
+  "land": "Frankrijk",
+  "regio": "Château de Cheverny",
+  "type": "aimant"
+ },
+ {
   "img": "assets/magneten/frankrijk-nancy-1.webp",
   "land": "Frankrijk",
   "regio": "Nancy",
